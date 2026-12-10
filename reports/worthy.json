@@ -1,0 +1,626 @@
+{
+  "site": "https://florist.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/1162-2/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/bunga-papan/akrilik/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/anniversary/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/duka/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/hari-besar/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/karton/",
+      "score": 87
+    },
+    {
+      "url": "/bunga-papan/kelulusan/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/opening-bisnis/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/page/10/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/2/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/3/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/4/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/5/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/6/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/7/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/8/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/page/9/",
+      "score": 90
+    },
+    {
+      "url": "/bunga-papan/printing/",
+      "score": 87
+    },
+    {
+      "url": "/bunga-papan/sidang-skripsi-proposal/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/styrofoam/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/triplek-kayu/",
+      "score": 87
+    },
+    {
+      "url": "/bunga-papan/ulang-tahun/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/wedding/",
+      "score": 91
+    },
+    {
+      "url": "/bunga-papan/wisuda/",
+      "score": 91
+    },
+    {
+      "url": "/bunga/anggrek/anggrek-cattleya/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/anggrek/anggrek-cymbidium/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/anggrek/anggrek-dendrobium/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/anggrek/anggrek-phalaenopsis-moth-orchid/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anggrek/anggrek-vanda/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/anggrek/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-dianthus/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-fringed-fringed-carnation/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-harum-sweet-william-atau-dianthus-barbatus/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-mini-mini-carnation-atau-spray-carnation/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-pikoti-picotee-carnation/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/anyelir-standar-standard-carnation/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/anyelir-carnation/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/daffodil-narcissus/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/daffodil/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/daisy-african-osteospermum/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/daisy-gerbera/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/daisy-marguerite-argyranthemum-frutescens/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/daisy-michaelmas-aster-amellus/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/daisy-oxeye-leucanthemum-vulgare/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/daisy-shasta-leucanthemum-x-superbum/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/daisy/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/garbera/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/gardenia-jasminoides/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gardenia/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/gerbera-hybrida/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gerbera-jamesonii/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gerbera-mini/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gerbera-pinggir/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gypsophila-elegans/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gypsophila-muralis/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gypsophila-paniculata/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gypsophila-repens/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/gypsophila/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea-arborescens-smooth-hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea-macrophylla-bigleaf-hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea-paniculata-panicle-hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea-quercifolia-oakleaf-hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea-serrata-mountain-hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/hydrangea/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/lily-asiatic-lilium-asiatic/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/lily-calla-zantedeschia/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/lily-oriental-lilium-oriental/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/lily-peru-alstroemeria/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/lily-trumpet-lilium-longiflorum/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/lily/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/matahari-double-dandy/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari-moulin-rouge/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari-procut-series/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari-sunrich-orange/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari-teddy-bear/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari-vanilla-ice/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/matahari/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/mawar-david-austin-english-roses/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/mawar-floribunda/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar-grandiflora/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar-hybrid-tea/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar-miniatur/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar-polyantha/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar-rambler/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/mawar/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/peony-herbaceous/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/peony-intersectional-itoh/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/peony-tree-paeonia-suffruticosa/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/peony/",
+      "score": 85
+    },
+    {
+      "url": "/bunga/tulip-double-early/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-fringed/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-lily/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-parrot/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-single-early/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-triumph/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip-viridiflora/",
+      "score": 89
+    },
+    {
+      "url": "/bunga/tulip/",
+      "score": 85
+    },
+    {
+      "url": "/category/dekorasi-bunga-pernikahan/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-anniversary/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-duka-cita/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-hari-besar-hari-raya/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-kelulusan-graduation/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-opening-bisnis/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-pernikahan/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-sidang-skrispi-proposal/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-ulang-tahun/",
+      "score": 91
+    },
+    {
+      "url": "/category/flower-board/bunga-papan-wisuda/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/karangan-bunga/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/papan-bunga-akrilik/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/papan-bunga-kayu/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/papan-bunga-kertas/",
+      "score": 85
+    },
+    {
+      "url": "/category/flower-board/papan-bunga-styrofoam/",
+      "score": 85
+    },
+    {
+      "url": "/category/handbouquet/",
+      "score": 85
+    },
+    {
+      "url": "/category/paper-flower-board/",
+      "score": 85
+    },
+    {
+      "url": "/category/standing-flower/",
+      "score": 85
+    },
+    {
+      "url": "/category/styling-event/duka-cita/",
+      "score": 91
+    },
+    {
+      "url": "/category/styling-event/gala-dinner/",
+      "score": 85
+    },
+    {
+      "url": "/category/styling-event/",
+      "score": 85
+    },
+    {
+      "url": "/category/styling-event/pawai/",
+      "score": 87
+    },
+    {
+      "url": "/category/styling-event/pembukaan/",
+      "score": 85
+    },
+    {
+      "url": "/category/styling-event/pernikahan/",
+      "score": 91
+    },
+    {
+      "url": "/category/styling-event/pesta/",
+      "score": 87
+    },
+    {
+      "url": "/category/styling-event/ulang-tahun/",
+      "score": 91
+    },
+    {
+      "url": "/category/table-flower/",
+      "score": 81
+    },
+    {
+      "url": "/category/toko-bunga/",
+      "score": 85
+    },
+    {
+      "url": "/checkout/",
+      "score": 81
+    },
+    {
+      "url": "/flower-boards/",
+      "score": 94
+    },
+    {
+      "url": "/handbouquet/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 91
+    },
+    {
+      "url": "/layanan/",
+      "score": 87
+    },
+    {
+      "url": "/my-account/",
+      "score": 85
+    },
+    {
+      "url": "/paper-flower-board/",
+      "score": 94
+    },
+    {
+      "url": "/produk/bouquet-bunga-bloom-box-102/",
+      "score": 89
+    },
+    {
+      "url": "/produk/bouquet-bunga-bloom-box-103/",
+      "score": 82
+    },
+    {
+      "url": "/produk/bouquet-bunga-bloom-box-104/",
+      "score": 89
+    },
+    {
+      "url": "/produk/bunga-meja-01/",
+      "score": 82
+    },
+    {
+      "url": "/produk/bunga-meja-02/",
+      "score": 89
+    },
+    {
+      "url": "/produk/bunga-meja-03/",
+      "score": 82
+    },
+    {
+      "url": "/produk/hb-100-hand-bouquet/",
+      "score": 89
+    },
+    {
+      "url": "/produk/hb-200-hand-bouquet/",
+      "score": 89
+    },
+    {
+      "url": "/produk/hb-250-hand-bouquet/",
+      "score": 89
+    },
+    {
+      "url": "/produk/hb-500-hand-bouquet/",
+      "score": 89
+    },
+    {
+      "url": "/produk/paper-flower-board-100/",
+      "score": 89
+    },
+    {
+      "url": "/produk/paper-flower-board-101/",
+      "score": 89
+    },
+    {
+      "url": "/produk/paper-flower-board-102/",
+      "score": 89
+    },
+    {
+      "url": "/sample-page/",
+      "score": 87
+    },
+    {
+      "url": "/shop/",
+      "score": 81
+    },
+    {
+      "url": "/standing-flower/",
+      "score": 94
+    },
+    {
+      "url": "/styling-event/",
+      "score": 90
+    },
+    {
+      "url": "/table-flower/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 91
+    },
+    {
+      "url": "/toko-bunga/",
+      "score": 91
+    }
+  ]
+}
